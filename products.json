@@ -1,0 +1,402 @@
+[
+  {
+    "title": "Sony WH-1000XM5",
+    "description": "Premium wireless noise-cancelling headphones with exceptional sound quality.",
+    "price": 29990,
+    "category": "headphones",
+    "quantity": 15,
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600"
+  },
+  {
+    "title": "Apple AirPods Max",
+    "description": "Over-ear headphones with high-fidelity audio and active noise cancellation.",
+    "price": 59900,
+    "category": "headphones",
+    "quantity": 10,
+    "image": "https://images.unsplash.com/photo-1625245488600-f03c7d9e6c32?w=600"
+  },
+  {
+    "title": "JBL Tune 760NC",
+    "description": "Wireless headphones with adaptive noise cancellation and powerful bass.",
+    "price": 6999,
+    "category": "headphones",
+    "quantity": 25,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+  },
+  {
+    "title": "Bose QuietComfort Ultra",
+    "description": "Comfortable premium headphones with immersive audio and noise cancellation.",
+    "price": 34900,
+    "category": "headphones",
+    "quantity": 12,
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600"
+  },
+  {
+    "title": "Boat Rockerz 550",
+    "description": "Over-ear Bluetooth headphones with deep bass and long battery life.",
+    "price": 1999,
+    "category": "headphones",
+    "quantity": 40,
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600"
+  },
+  {
+    "title": "Sennheiser HD 450BT",
+    "description": "Wireless Bluetooth headphones with active noise cancellation.",
+    "price": 8990,
+    "category": "headphones",
+    "quantity": 18,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600"
+  },
+  {
+    "title": "Samsung Galaxy Buds2 Pro",
+    "description": "Compact wireless earbuds with intelligent noise cancellation and rich audio.",
+    "price": 17999,
+    "category": "headphones",
+    "quantity": 20,
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600"
+  },
+  {
+    "title": "OnePlus Buds Pro 2",
+    "description": "Premium earbuds with spatial audio and adaptive noise cancellation.",
+    "price": 11999,
+    "category": "headphones",
+    "quantity": 22,
+    "image": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=600"
+  },
+  {
+    "title": "Realme Buds Air 5 Pro",
+    "description": "Wireless earbuds with high-resolution audio and dual drivers.",
+    "price": 4999,
+    "category": "headphones",
+    "quantity": 30,
+    "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=600"
+  },
+  {
+    "title": "Beats Studio Pro",
+    "description": "Wireless over-ear headphones with powerful sound and comfortable cushioning.",
+    "price": 29900,
+    "category": "headphones",
+    "quantity": 14,
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600"
+  },
+  {
+    "title": "Nothing Ear",
+    "description": "Modern transparent wireless earbuds with clear sound and noise cancellation.",
+    "price": 9999,
+    "category": "headphones",
+    "quantity": 16,
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600"
+  },
+  {
+    "title": "Skullcandy Crusher Evo",
+    "description": "Wireless headphones featuring adjustable sensory bass and long battery life.",
+    "price": 12999,
+    "category": "headphones",
+    "quantity": 19,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+  },
+  {
+    "title": "Canon EOS R50",
+    "description": "Mirrorless camera with advanced autofocus and high-quality 4K video recording.",
+    "price": 74999,
+    "category": "camera",
+    "quantity": 8,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+  },
+  {
+    "title": "Sony Alpha A6400",
+    "description": "Compact mirrorless camera with fast autofocus and excellent image quality.",
+    "price": 82999,
+    "category": "camera",
+    "quantity": 7,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+  },
+  {
+    "title": "Nikon Z50",
+    "description": "Mirrorless DX camera designed for travel photography and everyday shooting.",
+    "price": 76999,
+    "category": "camera",
+    "quantity": 9,
+    "image": "https://images.unsplash.com/photo-1510127034890-1eea1813d13d?w=600"
+  },
+  {
+    "title": "Fujifilm X-T30 II",
+    "description": "Stylish mirrorless camera with film simulation modes and excellent image quality.",
+    "price": 89999,
+    "category": "camera",
+    "quantity": 6,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+  },
+  {
+    "title": "Canon EOS 200D II",
+    "description": "Beginner-friendly DSLR camera with a touchscreen and high-resolution sensor.",
+    "price": 52999,
+    "category": "camera",
+    "quantity": 11,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+  },
+  {
+    "title": "GoPro Hero 12 Black",
+    "description": "Action camera with 5.3K video, waterproof design, and advanced stabilization.",
+    "price": 39999,
+    "category": "camera",
+    "quantity": 13,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+  },
+  {
+    "title": "Sony ZV-E10",
+    "description": "Vlogging mirrorless camera with interchangeable lenses and 4K video.",
+    "price": 69990,
+    "category": "camera",
+    "quantity": 10,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+  },
+  {
+    "title": "Nikon D7500",
+    "description": "Powerful DSLR camera for sports, wildlife, and professional photography.",
+    "price": 89999,
+    "category": "camera",
+    "quantity": 5,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+  },
+  {
+    "title": "Canon PowerShot G7 X Mark III",
+    "description": "Compact digital camera with a flip screen and excellent video capabilities.",
+    "price": 64999,
+    "category": "camera",
+    "quantity": 7,
+    "image": "https://images.unsplash.com/photo-1510127034890-1eea1813d13d?w=600"
+  },
+  {
+    "title": "DJI Osmo Action 4",
+    "description": "Durable action camera with excellent low-light performance and 4K recording.",
+    "price": 32990,
+    "category": "camera",
+    "quantity": 12,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+  },
+  {
+    "title": "Panasonic Lumix G7",
+    "description": "Mirrorless camera with 4K video recording and interchangeable lenses.",
+    "price": 44999,
+    "category": "camera",
+    "quantity": 8,
+    "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+  },
+  {
+    "title": "Olympus OM-D E-M10 IV",
+    "description": "Lightweight mirrorless camera with image stabilization and creative shooting modes.",
+    "price": 59999,
+    "category": "camera",
+    "quantity": 6,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+  },
+  {
+    "title": "Insta360 X4",
+    "description": "360-degree action camera with high-resolution video and creative editing features.",
+    "price": 45990,
+    "category": "camera",
+    "quantity": 9,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+  },
+  {
+    "title": "Apple iPhone 15",
+    "description": "Smartphone with a powerful processor, advanced dual camera, and OLED display.",
+    "price": 69900,
+    "category": "mobile",
+    "quantity": 15,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    "title": "Samsung Galaxy S24 Ultra",
+    "description": "Premium smartphone with an advanced camera system and large AMOLED display.",
+    "price": 129999,
+    "category": "mobile",
+    "quantity": 8,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "title": "OnePlus 12",
+    "description": "Flagship smartphone with a fast processor, smooth display, and fast charging.",
+    "price": 64999,
+    "category": "mobile",
+    "quantity": 12,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "title": "Google Pixel 8 Pro",
+    "description": "Smartphone with advanced AI photography and a high-quality OLED display.",
+    "price": 106999,
+    "category": "mobile",
+    "quantity": 7,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    "title": "Redmi Note 13 Pro",
+    "description": "Feature-rich smartphone with a high-resolution camera and vibrant display.",
+    "price": 24999,
+    "category": "mobile",
+    "quantity": 25,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "title": "Samsung Galaxy A55",
+    "description": "Mid-range smartphone with a Super AMOLED display and versatile cameras.",
+    "price": 39999,
+    "category": "mobile",
+    "quantity": 18,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "title": "Apple iPhone 14",
+    "description": "Powerful smartphone with a dual-camera system and Super Retina display.",
+    "price": 59900,
+    "category": "mobile",
+    "quantity": 10,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    "title": "Vivo V30 Pro",
+    "description": "Stylish smartphone with portrait photography features and fast charging.",
+    "price": 41999,
+    "category": "mobile",
+    "quantity": 14,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "title": "OPPO Reno 11 Pro",
+    "description": "Smartphone with a premium design, portrait camera, and AMOLED display.",
+    "price": 39999,
+    "category": "mobile",
+    "quantity": 16,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "title": "Nothing Phone 2",
+    "description": "Distinctive smartphone with a transparent design and smooth user interface.",
+    "price": 44999,
+    "category": "mobile",
+    "quantity": 9,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    "title": "Motorola Edge 50 Pro",
+    "description": "Premium mid-range smartphone with a curved display and fast charging.",
+    "price": 31999,
+    "category": "mobile",
+    "quantity": 13,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+  },
+  {
+    "title": "iQOO Neo 9 Pro",
+    "description": "Performance-focused smartphone with a powerful chipset and fast display.",
+    "price": 36999,
+    "category": "mobile",
+    "quantity": 11,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+  },
+  {
+    "title": "Realme 12 Pro Plus",
+    "description": "Smartphone with a periscope portrait camera and premium curved design.",
+    "price": 29999,
+    "category": "mobile",
+    "quantity": 20,
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+  },
+  {
+    "title": "Apple MacBook Air M2",
+    "description": "Lightweight laptop with Apple silicon, long battery life, and Retina display.",
+    "price": 99900,
+    "category": "laptop",
+    "quantity": 8,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
+  },
+  {
+    "title": "Dell XPS 15",
+    "description": "Premium laptop with a high-resolution display and powerful performance.",
+    "price": 159999,
+    "category": "laptop",
+    "quantity": 6,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "title": "HP Pavilion 15",
+    "description": "Everyday laptop for productivity, entertainment, and multitasking.",
+    "price": 62999,
+    "category": "laptop",
+    "quantity": 14,
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600"
+  },
+  {
+    "title": "ASUS ROG Zephyrus G14",
+    "description": "Compact gaming laptop with powerful graphics and a high-refresh display.",
+    "price": 149999,
+    "category": "laptop",
+    "quantity": 5,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600"
+  },
+  {
+    "title": "Lenovo IdeaPad Slim 5",
+    "description": "Slim laptop designed for students and professionals with reliable performance.",
+    "price": 69999,
+    "category": "laptop",
+    "quantity": 12,
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600"
+  },
+  {
+    "title": "Acer Aspire 7",
+    "description": "Versatile laptop with dedicated graphics for work, study, and gaming.",
+    "price": 57999,
+    "category": "laptop",
+    "quantity": 10,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "title": "Apple MacBook Pro 14",
+    "description": "Professional laptop with powerful Apple silicon and a stunning Liquid Retina display.",
+    "price": 169900,
+    "category": "laptop",
+    "quantity": 7,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"
+  },
+  {
+    "title": "MSI Katana 15",
+    "description": "Gaming laptop with dedicated NVIDIA graphics and a high-refresh-rate screen.",
+    "price": 109999,
+    "category": "laptop",
+    "quantity": 8,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600"
+  },
+  {
+    "title": "Dell Inspiron 14",
+    "description": "Compact productivity laptop with a modern design and responsive performance.",
+    "price": 58999,
+    "category": "laptop",
+    "quantity": 13,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+  },
+  {
+    "title": "HP Victus 16",
+    "description": "Gaming and entertainment laptop with dedicated graphics and a large display.",
+    "price": 89999,
+    "category": "laptop",
+    "quantity": 9,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600"
+  },
+  {
+    "title": "ASUS Vivobook 15",
+    "description": "Affordable everyday laptop with a vivid display and comfortable keyboard.",
+    "price": 52999,
+    "category": "laptop",
+    "quantity": 16,
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600"
+  },
+  {
+    "title": "Lenovo Legion 5",
+    "description": "High-performance gaming laptop with advanced cooling and dedicated graphics.",
+    "price": 119999,
+    "category": "laptop",
+    "quantity": 6,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600"
+  }
+]
