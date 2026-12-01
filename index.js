@@ -22,7 +22,9 @@ app.use(cors({
     credentials:true
 }))
 
-
+app.get("/", (req, res) => {
+    res.send("E-Commerce Backend API is Running!");
+});
 
 const port = process.env.PORT || 5000;
 
